@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cargo check *)",
+      "Bash(powershell -Command ' *)",
+      "Bash(cargo run *)",
+      "Bash(cargo test *)",
+      "Bash(taskkill /F /IM apfal.exe)",
+      "Bash(powershell -Command \"Get-Process apfal -ErrorAction SilentlyContinue | Stop-Process -Force; Start-Sleep 2; Write-Output 'done'\")",
+      "Bash(powershell -Command \"Get-Process apfal -ErrorAction SilentlyContinue | Stop-Process -Force\")",
+      "Bash(echo \"pid=$!\")",
+      "Bash(powershell -Command \"Get-Process apfal -ErrorAction SilentlyContinue | Stop-Process -Force; Start-Sleep 2\")",
+      "Bash(git reset *)",
+      "Bash(git add *)"
+    ]
+  }
+}

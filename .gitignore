@@ -1,0 +1,16 @@
+# Rust
+target/
+*.pdb
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.log
+
+.claude

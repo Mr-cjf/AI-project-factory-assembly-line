@@ -1,0 +1,2398 @@
+{
+  "version": "2.11",
+  "children": [
+    {
+      "type": "frame",
+      "id": "Brsyc",
+      "x": 0,
+      "y": 0,
+      "name": "Component Library",
+      "fill": "$bg",
+      "layout": "vertical",
+      "gap": "$spacing-xl",
+      "padding": "$spacing-xl",
+      "children": [
+        {
+          "type": "frame",
+          "id": "ygTyt",
+          "name": "btn-primary",
+          "reusable": true,
+          "height": 36,
+          "fill": "$accent",
+          "cornerRadius": "$radius-sm",
+          "gap": "$spacing-sm",
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "X5t6Gr",
+              "name": "label",
+              "fill": "#ffffff",
+              "content": "Button",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "xIfdD",
+          "name": "btn-secondary",
+          "reusable": true,
+          "height": 36,
+          "fill": "$card",
+          "cornerRadius": "$radius-sm",
+          "gap": "$spacing-sm",
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "Ep8Tq",
+              "name": "label",
+              "fill": "$text-primary",
+              "content": "Button",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ABI1O",
+          "name": "btn-danger",
+          "reusable": true,
+          "height": 36,
+          "fill": "$red",
+          "cornerRadius": "$radius-sm",
+          "gap": "$spacing-sm",
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "DXnbP",
+              "name": "label",
+              "fill": "#ffffff",
+              "content": "Delete",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "k9BBu",
+          "name": "input-field",
+          "reusable": true,
+          "width": 320,
+          "layout": "vertical",
+          "gap": "$spacing-xs",
+          "children": [
+            {
+              "type": "text",
+              "id": "gHBg3",
+              "name": "input-label",
+              "fill": "$text-muted",
+              "content": "Label",
+              "fontFamily": "$font-sans",
+              "fontSize": 11,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "Tlail",
+              "name": "input-box",
+              "width": "fill_container",
+              "height": 36,
+              "fill": "$card",
+              "cornerRadius": "$radius-sm",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "$border"
+              },
+              "padding": [
+                0,
+                12
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "BSq5H",
+                  "name": "input-text",
+                  "fill": "$text-muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Placeholder",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "c3XnK",
+          "name": "tree-item",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 28,
+          "cornerRadius": "$radius-sm",
+          "gap": 6,
+          "padding": [
+            0,
+            8
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "wDp8s",
+              "name": "tree-icon",
+              "content": "📁",
+              "fontFamily": "$font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "rFfGJ",
+              "name": "tree-label",
+              "fill": "$text-primary",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "folder-name",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Cg0Fv",
+          "name": "tab-item",
+          "reusable": true,
+          "height": 36,
+          "fill": "$panel",
+          "cornerRadius": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "gap": 10,
+          "padding": [
+            0,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "sYwUo",
+              "name": "tab-label",
+              "fill": "$text-primary",
+              "content": "TabName.xyz",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "lwrsC",
+              "name": "tab-close",
+              "fill": "$text-muted",
+              "content": "✕",
+              "fontFamily": "$font-sans",
+              "fontSize": 11,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "G8afSd",
+          "name": "menu-bar",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 32,
+          "fill": "$panel",
+          "gap": 2,
+          "padding": [
+            0,
+            8
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "YzcA2",
+              "name": "menu-file",
+              "fill": "$text-primary",
+              "content": "File",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "t3KaCn",
+              "name": "menu-edit",
+              "fill": "$text-primary",
+              "content": "Edit",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "d88f0f",
+              "name": "menu-view",
+              "fill": "$text-primary",
+              "content": "View",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "afxlF",
+          "name": "status-bar",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 24,
+          "fill": "$accent",
+          "gap": "$spacing-lg",
+          "padding": [
+            0,
+            12
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "D4Mkf",
+              "name": "status-path",
+              "fill": "#ffffff",
+              "content": "~/projects/my-app",
+              "fontFamily": "$font-sans",
+              "fontSize": 11,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "B66p80",
+              "name": "status-git",
+              "fill": "#ffffff",
+              "content": "main",
+              "fontFamily": "$font-sans",
+              "fontSize": 11,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "L7UHx",
+      "x": 0,
+      "y": 540,
+      "name": "modal-overlay",
+      "reusable": true,
+      "width": 1440,
+      "height": 900,
+      "fill": "#00000080",
+      "layout": "vertical",
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "s9Taq",
+          "name": "modal-card",
+          "width": 480,
+          "fill": "$panel",
+          "cornerRadius": "$radius-lg",
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#00000040",
+            "offset": {
+              "x": 0,
+              "y": 8
+            },
+            "blur": 32
+          },
+          "layout": "vertical",
+          "gap": "$spacing-lg",
+          "padding": "$spacing-xl",
+          "children": [
+            {
+              "type": "text",
+              "id": "ws9HE",
+              "name": "modal-title",
+              "fill": "$text-primary",
+              "content": "Dialog Title",
+              "fontFamily": "$font-sans",
+              "fontSize": 18,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "f0nv2",
+              "name": "modal-body",
+              "fill": "$text-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Dialog content goes here.",
+              "fontFamily": "$font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "VHPbM",
+              "name": "modal-actions",
+              "width": "fill_container",
+              "gap": "$spacing-md",
+              "justifyContent": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "zIAh5",
+                  "name": "modal-cancel-btn",
+                  "fill": "$text-primary",
+                  "content": "Cancel",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "clZTi",
+                  "name": "modal-confirm-btn",
+                  "fill": "#ffffff",
+                  "content": "Confirm",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Wrj7e",
+      "x": 408,
+      "y": 0,
+      "name": "Welcome Screen",
+      "width": 1440,
+      "height": 900,
+      "fill": "$bg",
+      "layout": "vertical",
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "BETSb",
+          "name": "Welcome Content",
+          "width": 520,
+          "layout": "vertical",
+          "gap": "$spacing-2xl",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "BU389",
+              "name": "logoArea",
+              "layout": "vertical",
+              "gap": "$spacing-md",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "JXSCx",
+                  "name": "logo-icon",
+                  "fill": "$accent",
+                  "content": "◈",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 56,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "cWg7D",
+                  "name": "app-name",
+                  "fill": "$text-primary",
+                  "content": "Project Foundry",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 28,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "I4kXdv",
+                  "name": "app-subtitle",
+                  "fill": "$text-muted",
+                  "content": "跨平台项目管理 IDE · 中英双语切换",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qOpVN",
+              "name": "btnRow",
+              "gap": "$spacing-lg",
+              "children": [
+                {
+                  "id": "uXCSA",
+                  "type": "ref",
+                  "ref": "xIfdD",
+                  "name": "openBtn",
+                  "descendants": {
+                    "Ep8Tq": {
+                      "content": "打开项目"
+                    }
+                  }
+                },
+                {
+                  "id": "Y1l8bG",
+                  "type": "ref",
+                  "ref": "ygTyt",
+                  "name": "newBtn",
+                  "descendants": {
+                    "X5t6Gr": {
+                      "content": "新建项目"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "v79M1c",
+              "fill": "$border",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "B9Zf7M",
+              "name": "recentSec",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$spacing-md",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "eJyyM",
+                  "fill": "$text-muted",
+                  "content": "最近项目",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 12,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "gyX2G",
+                  "name": "r1",
+                  "width": "fill_container",
+                  "height": 48,
+                  "fill": "$card",
+                  "cornerRadius": "$radius-md",
+                  "gap": "$spacing-md",
+                  "padding": [
+                    0,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "O3K8k",
+                      "content": "📁",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ElIZm",
+                      "fill": "$text-primary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "my-react-app",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "H6Z54",
+                      "fill": "$text-muted",
+                      "content": "~/projects/my-react-app",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yRZIC",
+                  "name": "r2",
+                  "width": "fill_container",
+                  "height": 48,
+                  "fill": "$card",
+                  "cornerRadius": "$radius-md",
+                  "gap": "$spacing-md",
+                  "padding": [
+                    0,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "S0RTH",
+                      "content": "📁",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xwNPV",
+                      "fill": "$text-primary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "python-backend-api",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "fWrI6",
+                      "fill": "$text-muted",
+                      "content": "~/projects/python-backend",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "TSzvd",
+                  "name": "r3",
+                  "width": "fill_container",
+                  "height": 48,
+                  "fill": "$card",
+                  "cornerRadius": "$radius-md",
+                  "gap": "$spacing-md",
+                  "padding": [
+                    0,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XhGMO",
+                      "content": "📁",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vUuw3",
+                      "fill": "$text-primary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "ai-model-trainer",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "f4195B",
+                      "fill": "$text-muted",
+                      "content": "~/projects/ai-model-trainer",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "q3Jt6o",
+              "fill": "$text-muted",
+              "content": "版本 2025.1  ·  构建 #PF-251.1234  ·  支持中英双语",
+              "fontFamily": "$font-sans",
+              "fontSize": 11,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "eZD7W",
+      "x": 1888,
+      "y": 0,
+      "name": "Main IDE Window",
+      "width": 1440,
+      "height": 900,
+      "fill": "$bg",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "AGTrY",
+          "name": "Menu Bar",
+          "width": "fill_container",
+          "height": 32,
+          "fill": "$panel",
+          "gap": "$spacing-lg",
+          "padding": [
+            0,
+            12
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "B9HJM",
+              "fill": "$text-primary",
+              "content": "文件",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "Af0qj",
+              "name": "lang-toggle",
+              "fill": "$accent",
+              "content": "EN 中",
+              "fontFamily": "$font-sans",
+              "fontSize": 12,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "trQYn",
+          "name": "Toolbar",
+          "width": "fill_container",
+          "height": 40,
+          "fill": "$panel",
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "$border"
+          },
+          "gap": "$spacing-xs",
+          "padding": [
+            0,
+            12
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "TDzUZ",
+              "fill": "$text-muted",
+              "content": "📂 打开",
+              "fontFamily": "$font-sans",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "hLDLp",
+              "fill": "$text-muted",
+              "content": "✨ 新建",
+              "fontFamily": "$font-sans",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "badih",
+              "fill": "$text-muted",
+              "content": "💾 保存",
+              "fontFamily": "$font-sans",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "eC14g",
+              "fill": "$text-muted",
+              "content": "↩ 撤销",
+              "fontFamily": "$font-sans",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "P7hr6",
+              "fill": "$text-muted",
+              "content": "↪ 重做",
+              "fontFamily": "$font-sans",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "TAXCo",
+              "fill": "$green",
+              "content": "▶ 运行",
+              "fontFamily": "$font-sans",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Bjuor",
+          "name": "Body",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": [
+            {
+              "type": "frame",
+              "id": "g5SAY",
+              "name": "Project Panel",
+              "width": "fit_content(0)",
+              "height": "fill_container",
+              "fill": "$panel",
+              "stroke": {
+                "align": "inside",
+                "thickness": {
+                  "right": 1
+                },
+                "fill": "$border"
+              },
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "JOMfC",
+                  "name": "Panel Header",
+                  "width": "fill_container",
+                  "height": 36,
+                  "gap": "$spacing-sm",
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "SnqpU",
+                      "fill": "$text-muted",
+                      "content": "项目文件",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 11,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YbxxK",
+                  "name": "Project Header",
+                  "width": "fill_container",
+                  "height": 36,
+                  "gap": "$spacing-sm",
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Nr9Ok",
+                      "fill": "$text-muted",
+                      "content": "▼",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "weNLa",
+                      "fill": "$text-primary",
+                      "content": "my-react-app",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "id": "G2D30",
+                  "type": "ref",
+                  "ref": "c3XnK",
+                  "name": "t1",
+                  "descendants": {
+                    "rFfGJ": {
+                      "content": "src"
+                    }
+                  }
+                },
+                {
+                  "id": "NE2PN",
+                  "type": "ref",
+                  "ref": "c3XnK",
+                  "name": "t2",
+                  "descendants": {
+                    "rFfGJ": {
+                      "content": "public"
+                    }
+                  }
+                },
+                {
+                  "id": "X5MXK",
+                  "type": "ref",
+                  "ref": "c3XnK",
+                  "name": "t3",
+                  "descendants": {
+                    "wDp8s": {
+                      "content": "📂"
+                    },
+                    "rFfGJ": {
+                      "content": "components"
+                    }
+                  }
+                },
+                {
+                  "id": "HSXdD",
+                  "type": "ref",
+                  "ref": "c3XnK",
+                  "name": "t4",
+                  "descendants": {
+                    "wDp8s": {
+                      "content": "📄"
+                    },
+                    "rFfGJ": {
+                      "content": "package.json"
+                    }
+                  }
+                },
+                {
+                  "id": "XrEs0",
+                  "type": "ref",
+                  "ref": "c3XnK",
+                  "name": "t5",
+                  "descendants": {
+                    "wDp8s": {
+                      "content": "📄"
+                    },
+                    "rFfGJ": {
+                      "content": "README.md"
+                    }
+                  }
+                },
+                {
+                  "id": "tPnee",
+                  "type": "ref",
+                  "ref": "c3XnK",
+                  "name": "t6",
+                  "descendants": {
+                    "wDp8s": {
+                      "content": "📄"
+                    },
+                    "rFfGJ": {
+                      "content": "tsconfig.json"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "IpGvL",
+              "name": "Editor Area",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$bg",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "xeWih",
+                  "name": "Tab Bar",
+                  "width": "fill_container",
+                  "height": 36,
+                  "fill": "$panel",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "bottom": 1
+                    },
+                    "fill": "$border"
+                  },
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "hIFKt",
+                      "type": "ref",
+                      "ref": "Cg0Fv",
+                      "name": "tab1",
+                      "descendants": {
+                        "sYwUo": {
+                          "content": "App.tsx"
+                        }
+                      }
+                    },
+                    {
+                      "id": "OLIF0",
+                      "type": "ref",
+                      "ref": "Cg0Fv",
+                      "name": "tab2",
+                      "descendants": {
+                        "sYwUo": {
+                          "content": "index.ts"
+                        }
+                      }
+                    },
+                    {
+                      "id": "S0dHDD",
+                      "type": "ref",
+                      "ref": "Cg0Fv",
+                      "name": "tab3",
+                      "descendants": {
+                        "sYwUo": {
+                          "content": "styles.css"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wsgIo",
+                  "name": "Editor Body",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$bg",
+                  "padding": [
+                    8,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hr4gF",
+                      "name": "Gutter",
+                      "width": 52,
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "padding": [
+                        0,
+                        12,
+                        0,
+                        0
+                      ],
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "e6NxG",
+                          "fill": "$text-muted",
+                          "content": "1",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "grBuu",
+                          "fill": "$text-muted",
+                          "content": "2",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "R6LvpC",
+                          "fill": "$text-muted",
+                          "content": "3",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "G5uUmU",
+                          "fill": "$text-muted",
+                          "content": "4",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "oKJFK",
+                          "fill": "$text-muted",
+                          "content": "5",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZyQX2",
+                          "fill": "$text-muted",
+                          "content": "6",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "J7Ovez",
+                          "fill": "$text-muted",
+                          "content": "7",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "I1zlJ8",
+                          "fill": "$text-muted",
+                          "content": "8",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "aEavl",
+                      "name": "Code Area",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PD189",
+                          "fill": "$text-primary",
+                          "content": "import React from 'react';",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "a0OxX",
+                          "fill": "$text-primary",
+                          "content": "import \"./styles.css\";",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "etUvG",
+                          "fill": "$text-muted",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KpN0a",
+                          "fill": "$purple",
+                          "content": "function App() {",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gYUF5",
+                          "fill": "$text-primary",
+                          "content": "  const [count, setCount] = useState(0);",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "A5dal",
+                          "fill": "$text-muted",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "rLCfB",
+                          "fill": "$purple",
+                          "content": "  return (",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "QTZM8",
+                          "fill": "$cyan",
+                          "content": "    <div className=\"App\">",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "x310w",
+          "name": "Status Bar",
+          "width": "fill_container",
+          "height": 24,
+          "fill": "$accent",
+          "gap": "$spacing-xl",
+          "padding": [
+            0,
+            14
+          ],
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "bPQ0X",
+          "fill": "#ffffff",
+          "content": "~/projects/my-react-app",
+          "fontFamily": "$font-sans",
+          "fontSize": 11,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "RFVow",
+          "fill": "#e0af68",
+          "content": "main 分支",
+          "fontFamily": "$font-sans",
+          "fontSize": 11,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "OmPdS",
+          "fill": "#ffffff99",
+          "content": "UTF-8",
+          "fontFamily": "$font-sans",
+          "fontSize": 11,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "i7KgLr",
+          "fill": "#ffffff99",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "第 8 行, 第 23 列",
+          "textAlign": "right",
+          "fontFamily": "$font-sans",
+          "fontSize": 11,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "xEku9",
+      "x": 3388,
+      "y": 0,
+      "name": "New Project Dialog",
+      "width": 1440,
+      "height": 900,
+      "fill": "#00000080",
+      "layout": "vertical",
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "IZhuC",
+          "name": "Dialog Card",
+          "width": 480,
+          "fill": "$panel",
+          "cornerRadius": "$radius-lg",
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#00000060",
+            "offset": {
+              "x": 0,
+              "y": 12
+            },
+            "blur": 40
+          },
+          "layout": "vertical",
+          "gap": "$spacing-lg",
+          "padding": [
+            28,
+            32,
+            24,
+            32
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "n9Jgt0",
+              "fill": "$text-primary",
+              "content": "新建项目",
+              "fontFamily": "$font-sans",
+              "fontSize": 20,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "cAZTr",
+              "fill": "$text-muted",
+              "content": "从文件夹创建新项目",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "AV6IY",
+              "fill": "$text-muted",
+              "content": "项目名称",
+              "fontFamily": "$font-sans",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "c8TUB",
+              "name": "nameBox",
+              "width": "fill_container",
+              "height": 36,
+              "fill": "$card",
+              "cornerRadius": "$radius-sm",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "$border"
+              },
+              "padding": [
+                0,
+                12
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "B8aCLx",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "my-new-project",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "r53vU",
+              "fill": "$text-muted",
+              "content": "项目位置",
+              "fontFamily": "$font-sans",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "Myh3D",
+              "name": "locRow",
+              "width": "fill_container",
+              "gap": "$spacing-sm",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Hdm9d",
+                  "name": "locBox",
+                  "width": "fill_container",
+                  "height": 36,
+                  "fill": "$card",
+                  "cornerRadius": "$radius-sm",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$border"
+                  },
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "H1QOCf",
+                      "fill": "$text-primary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "~/projects/my-new-project",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "C4Evk",
+                  "name": "browseBtn",
+                  "height": 36,
+                  "fill": "$card",
+                  "cornerRadius": "$radius-sm",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$border"
+                  },
+                  "padding": [
+                    0,
+                    16
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qNMa5",
+                      "fill": "$text-primary",
+                      "content": "浏览",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "i5OIl",
+              "fill": "$text-muted",
+              "content": "项目类型",
+              "fontFamily": "$font-sans",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "cjeDs",
+              "name": "typeRow",
+              "width": "fill_container",
+              "gap": "$spacing-sm",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "MWvX1",
+                  "name": "t1",
+                  "width": "fill_container",
+                  "height": 36,
+                  "fill": "$card",
+                  "cornerRadius": "$radius-sm",
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "oP9F9",
+                      "fill": "$text-primary",
+                      "content": "空白项目",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "of09X",
+                  "name": "t2",
+                  "width": "fill_container",
+                  "height": 36,
+                  "fill": "$accent",
+                  "cornerRadius": "$radius-sm",
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YqFUq",
+                      "fill": "#ffffff",
+                      "content": "React",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "my6Dx",
+                  "name": "t3",
+                  "width": "fill_container",
+                  "height": 36,
+                  "fill": "$card",
+                  "cornerRadius": "$radius-sm",
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "v0X9gl",
+                      "fill": "$text-primary",
+                      "content": "Python",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vdZya",
+              "name": "actions",
+              "width": "fill_container",
+              "gap": "$spacing-md",
+              "justifyContent": "end",
+              "children": [
+                {
+                  "id": "xI1Ja",
+                  "type": "ref",
+                  "ref": "xIfdD",
+                  "name": "cancelRef",
+                  "descendants": {
+                    "Ep8Tq": {
+                      "content": "取消"
+                    }
+                  }
+                },
+                {
+                  "id": "kwwy6",
+                  "type": "ref",
+                  "ref": "ygTyt",
+                  "name": "createRef",
+                  "descendants": {
+                    "X5t6Gr": {
+                      "content": "创建"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "uSFbG",
+      "x": 3388,
+      "y": 940,
+      "name": "Open Project Dialog",
+      "width": 1440,
+      "height": 900,
+      "fill": "#00000080",
+      "layout": "vertical",
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "NSeA0",
+          "name": "Dialog Card",
+          "width": 520,
+          "fill": "$panel",
+          "cornerRadius": "$radius-lg",
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#00000060",
+            "offset": {
+              "x": 0,
+              "y": 12
+            },
+            "blur": 40
+          },
+          "layout": "vertical",
+          "gap": "$spacing-lg",
+          "padding": [
+            28,
+            32,
+            24,
+            32
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "iScGW",
+              "fill": "$text-primary",
+              "content": "打开项目",
+              "fontFamily": "$font-sans",
+              "fontSize": 20,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "bgqAl",
+              "fill": "$text-muted",
+              "content": "选择要打开的项目文件夹",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "wE3ir",
+              "fill": "$text-muted",
+              "content": "文件夹路径",
+              "fontFamily": "$font-sans",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "fsGUy",
+              "name": "pathRow",
+              "width": "fill_container",
+              "gap": "$spacing-sm",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ixmmH",
+                  "name": "pathBox",
+                  "width": "fill_container",
+                  "height": 36,
+                  "fill": "$card",
+                  "cornerRadius": "$radius-sm",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 2,
+                    "fill": "$accent"
+                  },
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qvNdg",
+                      "fill": "$text-primary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "~/projects/my-react-app",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "P9d1E",
+                  "name": "b2",
+                  "height": 36,
+                  "fill": "$card",
+                  "cornerRadius": "$radius-sm",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$border"
+                  },
+                  "padding": [
+                    0,
+                    16
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YhsuG",
+                      "fill": "$text-primary",
+                      "content": "浏览",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "M35a3",
+              "fill": "$text-muted",
+              "content": "文件夹浏览",
+              "fontFamily": "$font-sans",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "PIsBh",
+              "name": "browserArea",
+              "width": "fill_container",
+              "height": 180,
+              "fill": "$bg",
+              "cornerRadius": "$radius-sm",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "$border"
+              },
+              "layout": "vertical",
+              "padding": "$spacing-sm",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "MvWQY",
+                  "name": "b1",
+                  "width": "fill_container",
+                  "height": 28,
+                  "cornerRadius": "$radius-sm",
+                  "gap": 6,
+                  "padding": [
+                    0,
+                    8
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CWgqg",
+                      "content": "📁",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TX7kN",
+                      "fill": "$text-primary",
+                      "content": "Projects",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rYrSD",
+                  "name": "b2",
+                  "width": "fill_container",
+                  "height": 28,
+                  "cornerRadius": "$radius-sm",
+                  "gap": 6,
+                  "padding": [
+                    0,
+                    8,
+                    0,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "eSe4d",
+                      "content": "📁",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jjIix",
+                      "fill": "$accent",
+                      "content": "my-react-app",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DvR8y",
+                  "name": "b3",
+                  "width": "fill_container",
+                  "height": 28,
+                  "cornerRadius": "$radius-sm",
+                  "gap": 6,
+                  "padding": [
+                    0,
+                    8,
+                    0,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bfxiX",
+                      "content": "📁",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "A42tH",
+                      "fill": "$text-primary",
+                      "content": "python-backend-api",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "G4Nsr",
+                  "name": "b4",
+                  "width": "fill_container",
+                  "height": 28,
+                  "cornerRadius": "$radius-sm",
+                  "gap": 6,
+                  "padding": [
+                    0,
+                    8,
+                    0,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sHHfA",
+                      "content": "📁",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "coMfz",
+                      "fill": "$text-primary",
+                      "content": "ai-model-trainer",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "UZsEo",
+              "name": "actions2",
+              "width": "fill_container",
+              "gap": "$spacing-md",
+              "justifyContent": "end",
+              "children": [
+                {
+                  "id": "J2kBzi",
+                  "type": "ref",
+                  "ref": "xIfdD",
+                  "name": "cancel2",
+                  "descendants": {
+                    "Ep8Tq": {
+                      "content": "取消"
+                    }
+                  }
+                },
+                {
+                  "id": "BNLZ5",
+                  "type": "ref",
+                  "ref": "ygTyt",
+                  "name": "open2",
+                  "descendants": {
+                    "X5t6Gr": {
+                      "content": "打开"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "XDVj5",
+      "x": 4888,
+      "y": 940,
+      "name": "Duplicate Warning Dialog",
+      "width": 1440,
+      "height": 900,
+      "fill": "#00000080",
+      "layout": "vertical",
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "LuWbm",
+          "name": "Dialog Card",
+          "width": 440,
+          "fill": "$panel",
+          "cornerRadius": "$radius-lg",
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#00000060",
+            "offset": {
+              "x": 0,
+              "y": 12
+            },
+            "blur": 40
+          },
+          "layout": "vertical",
+          "gap": "$spacing-md",
+          "padding": [
+            20,
+            32
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "zaIsE",
+              "content": "⚠",
+              "fontFamily": "$font-sans",
+              "fontSize": 40,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "enQsA",
+              "fill": "$text-primary",
+              "content": "项目重复",
+              "fontFamily": "$font-sans",
+              "fontSize": 18,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "WliwE",
+              "fill": "$text-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "此文件夹已在其他项目中打开。",
+              "textAlign": "center",
+              "fontFamily": "$font-sans",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "x9QBHj",
+              "fill": "$text-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "再次打开可能导致冲突。",
+              "textAlign": "center",
+              "fontFamily": "$font-sans",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "lZ7lx",
+              "name": "dupBox",
+              "width": "fill_container",
+              "fill": "$card",
+              "cornerRadius": "$radius-sm",
+              "gap": "$spacing-md",
+              "padding": "$spacing-md",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "uUop2",
+                  "content": "📂",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "zewNb",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "my-react-app  •  ~/projects/my-react-app",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "c4qxc",
+              "name": "act3",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$spacing-sm",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "z4qmSJ",
+                  "name": "switchBtn",
+                  "width": "fill_container",
+                  "height": 36,
+                  "fill": "$accent",
+                  "cornerRadius": "$radius-sm",
+                  "padding": [
+                    0,
+                    16
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "cEw8f",
+                      "fill": "#ffffff",
+                      "content": "切换到已打开项目",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AVPzh",
+                  "name": "openAnyBtn",
+                  "width": "fill_container",
+                  "height": 36,
+                  "fill": "$card",
+                  "cornerRadius": "$radius-sm",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$border"
+                  },
+                  "padding": [
+                    0,
+                    16
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Q84Kf3",
+                      "fill": "$text-primary",
+                      "content": "仍然打开",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "id": "T3PJr",
+                  "type": "ref",
+                  "ref": "xIfdD",
+                  "width": "fill_container",
+                  "name": "cancel3",
+                  "descendants": {
+                    "Ep8Tq": {
+                      "content": "取消"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "mode": [
+      "dark",
+      "light"
+    ]
+  },
+  "variables": {
+    "accent": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#7aa2f7",
+          "theme": {
+            "mode": "dark"
+          }
+        },
+        {
+          "value": "#2959aa",
+          "theme": {
+            "mode": "light"
+          }
+        }
+      ]
+    },
+    "bg": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#1a1b26",
+          "theme": {
+            "mode": "dark"
+          }
+        },
+        {
+          "value": "#e6e7ed",
+          "theme": {
+            "mode": "light"
+          }
+        }
+      ]
+    },
+    "border": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#414868",
+          "theme": {
+            "mode": "dark"
+          }
+        },
+        {
+          "value": "#d4d9e2",
+          "theme": {
+            "mode": "light"
+          }
+        }
+      ]
+    },
+    "card": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#24283b",
+          "theme": {
+            "mode": "dark"
+          }
+        },
+        {
+          "value": "#f0f1f5",
+          "theme": {
+            "mode": "light"
+          }
+        }
+      ]
+    },
+    "cyan": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#7dcfff",
+          "theme": {
+            "mode": "dark"
+          }
+        },
+        {
+          "value": "#166775",
+          "theme": {
+            "mode": "light"
+          }
+        }
+      ]
+    },
+    "font-mono": {
+      "type": "string",
+      "value": "'Consolas', 'JetBrains Mono', monospace"
+    },
+    "font-sans": {
+      "type": "string",
+      "value": "'Segoe UI', 'Microsoft YaHei', sans-serif"
+    },
+    "green": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#73daca",
+          "theme": {
+            "mode": "dark"
+          }
+        },
+        {
+          "value": "#485e30",
+          "theme": {
+            "mode": "light"
+          }
+        }
+      ]
+    },
+    "orange": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#ff9e64",
+          "theme": {
+            "mode": "dark"
+          }
+        },
+        {
+          "value": "#965027",
+          "theme": {
+            "mode": "light"
+          }
+        }
+      ]
+    },
+    "panel": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#16161e",
+          "theme": {
+            "mode": "dark"
+          }
+        },
+        {
+          "value": "#ffffff",
+          "theme": {
+            "mode": "light"
+          }
+        }
+      ]
+    },
+    "purple": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#bb9af7",
+          "theme": {
+            "mode": "dark"
+          }
+        },
+        {
+          "value": "#7847bd",
+          "theme": {
+            "mode": "light"
+          }
+        }
+      ]
+    },
+    "radius-lg": {
+      "type": "number",
+      "value": 12
+    },
+    "radius-md": {
+      "type": "number",
+      "value": 8
+    },
+    "radius-sm": {
+      "type": "number",
+      "value": 4
+    },
+    "red": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#f7768e",
+          "theme": {
+            "mode": "dark"
+          }
+        },
+        {
+          "value": "#8c4351",
+          "theme": {
+            "mode": "light"
+          }
+        }
+      ]
+    },
+    "sidebar-width": {
+      "type": "number",
+      "value": 280
+    },
+    "spacing-2xl": {
+      "type": "number",
+      "value": 32
+    },
+    "spacing-lg": {
+      "type": "number",
+      "value": 16
+    },
+    "spacing-md": {
+      "type": "number",
+      "value": 12
+    },
+    "spacing-sm": {
+      "type": "number",
+      "value": 8
+    },
+    "spacing-xl": {
+      "type": "number",
+      "value": 24
+    },
+    "spacing-xs": {
+      "type": "number",
+      "value": 4
+    },
+    "statusbar-height": {
+      "type": "number",
+      "value": 24
+    },
+    "text-muted": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#787c99",
+          "theme": {
+            "mode": "dark"
+          }
+        },
+        {
+          "value": "#6b7280",
+          "theme": {
+            "mode": "light"
+          }
+        }
+      ]
+    },
+    "text-primary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#a9b1d6",
+          "theme": {
+            "mode": "dark"
+          }
+        },
+        {
+          "value": "#363c4d",
+          "theme": {
+            "mode": "light"
+          }
+        }
+      ]
+    },
+    "topbar-height": {
+      "type": "number",
+      "value": 48
+    },
+    "yellow": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#e0af68",
+          "theme": {
+            "mode": "dark"
+          }
+        },
+        {
+          "value": "#8f5e15",
+          "theme": {
+            "mode": "light"
+          }
+        }
+      ]
+    }
+  }
+}
